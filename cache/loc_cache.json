@@ -732,10 +732,10 @@
     "commits": 51
   },
   "ArturFGaldino/ArturFGaldino": {
-    "total_count": 104,
-    "adds": 4709,
-    "dels": 1281,
-    "commits": 104
+    "total_count": 105,
+    "adds": 4721,
+    "dels": 1293,
+    "commits": 105
   },
   "UnB-IHC/ihc2025.1-grupo1": {
     "total_count": 45,
@@ -1278,7 +1278,7 @@
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-MaesGuerreiras": {
-    "total_count": 303,
+    "total_count": 354,
     "adds": 0,
     "dels": 0,
     "commits": 0
@@ -1290,7 +1290,7 @@
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-SigCecp": {
-    "total_count": 154,
+    "total_count": 0,
     "adds": 0,
     "dels": 0,
     "commits": 0
@@ -1314,43 +1314,43 @@
     "commits": 3
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-DUOC-Finance": {
-    "total_count": 426,
+    "total_count": 579,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-FutBoard": {
-    "total_count": 485,
+    "total_count": 575,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-Sigma": {
-    "total_count": 83,
+    "total_count": 428,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET": {
-    "total_count": 332,
+    "total_count": 476,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-ClinicaEscolaFBr": {
-    "total_count": 1136,
+    "total_count": 1246,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-RedeCafuringa": {
-    "total_count": 581,
+    "total_count": 1079,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-202562-T02-TSI-AutoPecas": {
-    "total_count": 244,
+    "total_count": 317,
     "adds": 0,
     "dels": 0,
     "commits": 0
@@ -1362,31 +1362,31 @@
     "commits": 74
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-SpaceJam": {
-    "total_count": 191,
+    "total_count": 0,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-GameDuo": {
-    "total_count": 166,
+    "total_count": 276,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-UniCash": {
-    "total_count": 22,
+    "total_count": 521,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-MindCycle": {
-    "total_count": 148,
+    "total_count": 258,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-CyberSetor": {
-    "total_count": 412,
+    "total_count": 459,
     "adds": 0,
     "dels": 0,
     "commits": 0
@@ -1410,7 +1410,7 @@
     "commits": 0
   },
   "Bappoz/inflatrack": {
-    "total_count": 281,
+    "total_count": 282,
     "adds": 5185,
     "dels": 2653,
     "commits": 34
