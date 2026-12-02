@@ -732,10 +732,10 @@
     "commits": 51
   },
   "ArturFGaldino/ArturFGaldino": {
-    "total_count": 105,
-    "adds": 4721,
-    "dels": 1293,
-    "commits": 105
+    "total_count": 106,
+    "adds": 4743,
+    "dels": 1315,
+    "commits": 106
   },
   "UnB-IHC/ihc2025.1-grupo1": {
     "total_count": 45,
@@ -1290,7 +1290,7 @@
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-SigCecp": {
-    "total_count": 0,
+    "total_count": 155,
     "adds": 0,
     "dels": 0,
     "commits": 0
@@ -1362,7 +1362,7 @@
     "commits": 74
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-SpaceJam": {
-    "total_count": 0,
+    "total_count": 704,
     "adds": 0,
     "dels": 0,
     "commits": 0
