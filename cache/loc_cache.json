@@ -732,10 +732,10 @@
     "commits": 51
   },
   "ArturFGaldino/ArturFGaldino": {
-    "total_count": 125,
-    "adds": 4862,
-    "dels": 1434,
-    "commits": 125
+    "total_count": 126,
+    "adds": 4868,
+    "dels": 1440,
+    "commits": 126
   },
   "UnB-IHC/ihc2025.1-grupo1": {
     "total_count": 45,
@@ -1008,7 +1008,7 @@
     "commits": 0
   },
   "iogurt-startup/backend": {
-    "total_count": 236,
+    "total_count": 237,
     "adds": 4580,
     "dels": 213,
     "commits": 31
@@ -1020,7 +1020,7 @@
     "commits": 41
   },
   "iogurt-startup/frontend": {
-    "total_count": 208,
+    "total_count": 210,
     "adds": 6428,
     "dels": 228,
     "commits": 16
