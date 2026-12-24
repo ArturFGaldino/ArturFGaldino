@@ -70,9 +70,9 @@ Additionally, I hold **English proficiency**, reinforced by a 1-year academic im
 
 <!-- START_SECTION:github_stats -->
 - **Repos:** 7 {Contributed: 32} | **Stars:** 2 | **Followers:** 7
-- **Commits:** 807 | **Merged PRs:** 63 | **Code Reviews:** 16
+- **Commits:** 808 | **Merged PRs:** 63 | **Code Reviews:** 16
 - **Issues:** 3 Open | 63 Closed
 - **Top Languages:** Python 41.6% | TypeScript 23.5% | HTML 14.2% | JavaScript 9.0% | CSS 3.7%
-- **Lines of Code on GitHub:** 290,793 (349,821++, 59,028--)
+- **Lines of Code on GitHub:** 290,793 (349,829++, 59,036--)
 - **Member since:** 2 yrs, 1 mo
 <!-- END_SECTION:github_stats -->
